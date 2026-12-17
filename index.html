@@ -278,14 +278,13 @@
         </div>
 
         <div id="capsule-msg" class="capsule-notice"></div>
-        <div style="margin: 22px auto 6px; max-width: 230px; padding: 16px 14px; background: linear-gradient(145deg, #0a1322 0%, #132238 100%); border: 1.5px solid #d4af37; border-radius: 16px; box-shadow: 0 8px 20px rgba(10, 19, 34, 0.25); text-align: center;">
-            <div style="font-size: 9.5px; letter-spacing: 2px; color: #f5d782; text-transform: uppercase; margin-bottom: 10px; font-weight: 600;">✦ Digital Time Capsule ✦</div>
-            <div style="background: #fdf8eb; padding: 8px; border-radius: 10px; border: 1.5px solid #d4af37; display: inline-block;">
-                <img src="https://qrserver.com" alt="Scan to visit dhruvasrivatsa.com" style="display: block; width: 130px; height: 130px;" />
-            </div>
-            <div style="margin-top: 9px; font-size: 10px; letter-spacing: 1.4px; color: #f5d782; font-weight: 600;">SCAN TO VISIT</div>
-            <div style="font-size: 10.5px; color: #e2d5b5; margin-top: 2px; font-family: Georgia, serif; font-style: italic;">dhruvasrivatsa.com</div>
-        </div>
+             <div style="margin: 22px auto 6px; max-width: 230px; padding: 16px 14px; background: linear-gradient(145deg, #0a1322 0%, #132238 100%); border: 1.5px solid #d4af37; border-radius: 16px; box-shadow: 0 8px 20px rgba(10, 19, 34, 0.25); text-align: center;">
+         <div style="font-size: 9.5px; letter-spacing: 2px; color: #f5d782; text-transform: uppercase; margin-bottom: 10px; font-weight: 600;">✦ Digital Time Capsule ✦</div>
+         <div id="royal-qrcode" style="background: #fdf8eb; padding: 10px; border-radius: 10px; border: 1.5px solid #d4af37; display: inline-block;"></div>
+         <div style="margin-top: 9px; font-size: 10px; letter-spacing: 1.4px; color: #f5d782; font-weight: 600;">SCAN TO VISIT</div>
+         <div style="font-size: 10.5px; color: #e2d5b5; margin-top: 2px; font-family: Georgia, serif; font-style: italic;">dhruvasrivatsa.com</div>
+     </div>
+
 
         <div class="footer">
             Managed with love by Mom &amp; Dad • Established 2026
@@ -351,6 +350,17 @@
             setTimeout(() => { el.innerText = 'Email'; }, 2000);
         }
     </script>
+ <script src="https://cloudflare.com"></script>
+ <script>
+     new QRCode(document.getElementById("royal-qrcode"), {
+         text: "https://dhruvasrivatsa.com",
+         width: 130,
+         height: 130,
+         colorDark: "#0a1322",
+         colorLight: "#fdf8eb",
+         correctLevel: QRCode.CorrectLevel.H
+     });
+ </script>
 
 </body>
 </html>
