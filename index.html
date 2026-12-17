@@ -1,8 +1,9 @@
-<!DOCTYPE html>
+=<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
     <title>Dhruva Srivatsa Nadikoppu Srikantam</title>
     <style>
         * {
@@ -23,7 +24,7 @@
             background: linear-gradient(180deg, #ffffff 0%, #fcf9f2 100%);
             max-width: 760px;
             width: 100%;
-            padding: 24px 28px;
+            padding: 26px 30px;
             border-radius: 22px;
             box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
             border: 2px solid #d4af37;
@@ -85,11 +86,22 @@
             font-size: 12.5px;
             font-weight: 600;
         }
+        .live-age-pill {
+            display: inline-block;
+            margin-top: 8px;
+            background: #fdf8eb;
+            color: #7c5c12;
+            border: 1px solid #d4af37;
+            padding: 4px 12px;
+            border-radius: 14px;
+            font-size: 12px;
+            font-weight: 600;
+        }
         .bio {
             font-size: 14px;
             line-height: 1.55;
-            color: #3d4852;
-            margin: 10px 0 14px;
+            color: #2d3748;
+            margin: 12px 0 14px;
         }
         .parents {
             font-size: 13.5px;
@@ -136,7 +148,7 @@
         .section-box li {
             padding: 3.5px 0;
             font-size: 13px;
-            color: #4a5568;
+            color: #374151;
             line-height: 1.4;
         }
         .promise-quote {
@@ -145,15 +157,18 @@
             border-top: 1px dashed #e2d5b5;
             font-style: italic;
             font-size: 12px;
-            color: #6b5b35;
+            color: #5c4d2b;
             line-height: 1.45;
         }
         .links {
-            margin-top: 14px;
+            margin-top: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
         }
-        .links a {
+        .links a, .links button {
             display: inline-block;
-            margin: 4px;
             padding: 8px 16px;
             background: #0a1322;
             color: #f5d782;
@@ -162,17 +177,29 @@
             border-radius: 22px;
             font-size: 13px;
             font-weight: 600;
+            font-family: inherit;
+            cursor: pointer;
             transition: all 0.25s ease;
         }
-        .links a:hover {
+        .links a:hover, .links button:hover {
             background: #d4af37;
             color: #0a1322;
             transform: translateY(-2px);
         }
+        .capsule-notice {
+            margin-top: 12px;
+            font-size: 12.5px;
+            color: #0a1322;
+            background: #fdf8eb;
+            border: 1px solid #d4af37;
+            padding: 8px 14px;
+            border-radius: 10px;
+            display: none;
+        }
         .footer {
-            margin-top: 14px;
+            margin-top: 16px;
             font-size: 11.5px;
-            color: #8c7a53;
+            color: #7a6842;
         }
     </style>
 </head>
@@ -189,6 +216,8 @@
                 <div class="birth-badge">
                     🎂 Born: 13 April 2026 • New Delhi, INDIA
                 </div>
+                <br>
+                <div id="live-age" class="live-age-pill">✨ Calculating age...</div>
             </div>
         </div>
 
@@ -227,19 +256,42 @@
         </div>
 
         <div class="links">
-            <a href="https://substack.com/@dhruvasrivatsa" target="_blank" rel="noopener noreferrer">Read Letters (Substack)</a>
-            <a href="https://youtube.com/@dhruvasrivatsa" target="_blank" rel="noopener noreferrer">YouTube</a>
-            <a href="https://github.com/dhruvasrivatsa" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="https://open.spotify.com/playlist/6nRvZJfc8oMoBo9R9GsuLh" target="_blank" rel="noopener noreferrer">2026 Playlist</a>
-
-            <a href="#" onclick="navigator.clipboard.writeText('dhruvasrivatsa.unlinked676@passinbox.com'); this.innerText='✓ Email Copied!'; setTimeout(()=>this.innerText='Email', 2000); return false;">Email</a>
-
+            <a href="https://substack.com" target="_blank" rel="noopener noreferrer">Read Letters (Substack)</a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://spotify.com" target="_blank" rel="noopener noreferrer">2026 Playlist</a>
+            <button type="button" onclick="toggleCapsule()">🔒 18th Birthday Vault</button>
+            <a href="#" onclick="copyEmail(this); return false;">Email</a>
         </div>
+
+        <div id="capsule-msg" class="capsule-notice"></div>
 
         <div class="footer">
             Managed with love by Mom &amp; Dad • Established 2026
         </div>
     </div>
 
-</body>
-</html>
+    <script>
+        function updateAge() {
+            const birthDate = new Date(2026, 3, 13);
+            const today = new Date();
+            
+            let years = today.getFullYear() - birthDate.getFullYear();
+            let months = today.getMonth() - birthDate.getMonth();
+            let days = today.getDate() - birthDate.getDate();
+
+            if (days < 0) {
+                months--;
+                const prevMonth = new Date(today.getFullYear(), today.getMonth(), 0);
+                days += prevMonth.getDate();
+            }
+            if (months < 0) {
+                years--;
+                months += 12;
+            }
+
+            let parts = [];
+            if (years > 0) parts.push(`${years} Year${years > 1 ? 's' : ''}`);
+            if (months > 0) parts.push(`${months} Month${months > 1 ? 's' : ''}`);
+            parts.push(`${days} Day${days !== 1 ? 's' : ''}`);
+
