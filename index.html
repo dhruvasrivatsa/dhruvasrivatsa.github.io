@@ -341,6 +341,11 @@
             setTimeout(() => { el.innerText = 'Email'; }, 2000);
         }
     </script>
+const diff = Math.floor((new Date() - new Date(2026, 3, 13)) / 86400000);
+document.getElementById("live-age").innerText = `✨ ${Math.floor(diff/30)}m ${diff%30}d old`;
+function unlockVault() {
+  if (prompt("PIN:") === "2026") window.open("https://substack.com");
+}
 
 </body>
 </html>
