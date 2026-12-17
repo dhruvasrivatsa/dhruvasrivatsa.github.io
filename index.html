@@ -1,4 +1,4 @@
-=<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -256,10 +256,10 @@
         </div>
 
         <div class="links">
-            <a href="https://substack.com" target="_blank" rel="noopener noreferrer">Read Letters (Substack)</a>
-            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="https://spotify.com" target="_blank" rel="noopener noreferrer">2026 Playlist</a>
+            <a href="https://substack.com/@dhruvasrivatsa" target="_blank" rel="noopener noreferrer">Read Letters (Substack)</a>
+            <a href="https://youtube.com/@dhruvasrivatsa" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://github.com/dhruvasrivatsa" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://open.spotify.com/playlist/6nRvZJfc8oMoBo9R9GsuLh" target="_blank" rel="noopener noreferrer">2026 Playlist</a>
             <button type="button" onclick="toggleCapsule()">🔒 18th Birthday Vault</button>
             <a href="#" onclick="copyEmail(this); return false;">Email</a>
         </div>
@@ -294,4 +294,40 @@
             if (years > 0) parts.push(`${years} Year${years > 1 ? 's' : ''}`);
             if (months > 0) parts.push(`${months} Month${months > 1 ? 's' : ''}`);
             parts.push(`${days} Day${days !== 1 ? 's' : ''}`);
+                        document.getElementById("live-age").innerText = `✨ ${parts.join(', ')} old today`;
+        }
+        updateAge();
+
+        function toggleCapsule() {
+            const box = document.getElementById("capsule-msg");
+            const unlockDate = new Date(2044, 3, 13);
+            const today = new Date();
+
+            if (box.style.display === "block") {
+                box.style.display = "none";
+                return;
+            }
+
+            if (today >= unlockDate) {
+                box.innerHTML = `🎉 <strong>Happy 18th Birthday, Dhruva!</strong> <a href="https://substack.com" target="_blank" rel="noopener noreferrer" style="color:#9a741c; font-weight:bold;">Open Your Secret Letter →</a>`;
+            } else {
+                const diffDays = Math.ceil((unlockDate - today) / (1000 * 60 * 60 * 24));
+                box.innerHTML = `⏳ <strong>Time Capsule Locked:</strong> Reserved for Dhruva's 18th Birthday on <strong>13 April 2044</strong> (${diffDays.toLocaleString()} days to go!).`;
+            }
+            box.style.display = "block";
+        }
+
+        function copyEmail(el) {
+            const email = 'dhruvasrivatsa.unlinked676@passinbox.com';
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(email);
+            }
+            el.innerText = '✓ Email Copied!';
+            setTimeout(() => { el.innerText = 'Email'; }, 2000);
+        }
+    </script>
+
+</body>
+</html>
+
 
