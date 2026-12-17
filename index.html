@@ -6,100 +6,401 @@
     <meta name="robots" content="noindex, nofollow">
     <title>Dhruva Srivatsa Nadikoppu Srikantam</title>
     <style>
-        * { box-sizing: border-box; }
+        * {
+            box-sizing: border-box;
+        }
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background: radial-gradient(circle at top, #132238 0%, #070d17 100%);
-            color: #2c3e50; display: flex; justify-content: center;
-            align-items: center; min-height: 100vh; margin: 0; padding: 15px;
+            color: #2c3e50;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 15px;
         }
         .card {
             background: linear-gradient(180deg, #ffffff 0%, #fcf9f2 100%);
-            max-width: 760px; width: 100%; padding: 26px 30px;
-            border-radius: 22px; box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
-            border: 2px solid #d4af37; text-align: center;
+            max-width: 760px;
+            width: 100%;
+            padding: 26px 30px;
+            border-radius: 22px;
+            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+            border: 2px solid #d4af37;
+            text-align: center;
         }
         .header-row {
-            display: flex; align-items: center; justify-content: center;
-            gap: 22px; flex-wrap: wrap; margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 22px;
+            flex-wrap: wrap;
+            margin-bottom: 14px;
         }
         .logo-box {
-            width: 135px; height: 135px; border-radius: 20px; overflow: hidden;
+            width: 135px;
+            height: 135px;
+            border-radius: 20px;
+            overflow: hidden;
             box-shadow: 0 8px 20px rgba(10, 19, 34, 0.35);
-            border: 2.5px solid #d4af37; background: #0a1322; flex-shrink: 0;
+            border: 2.5px solid #d4af37;
+            background: #0a1322;
+            flex-shrink: 0;
         }
-        .logo-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
-        .title-info { text-align: left; }
-        @media (max-width: 560px) { .title-info { text-align: center; } }
-        h1 { font-size: 28px; margin: 0 0 3px; color: #0a1322; letter-spacing: 0.3px; }
-        h2 { font-size: 13px; font-weight: 600; color: #9a741c; margin: 0 0 10px; letter-spacing: 1.5px; text-transform: uppercase; }
+        .logo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .title-info {
+            text-align: left;
+        }
+        @media (max-width: 560px) {
+            .title-info {
+                text-align: center;
+            }
+        }
+        h1 {
+            font-size: 28px;
+            margin: 0 0 3px;
+            color: #0a1322;
+            letter-spacing: 0.3px;
+        }
+        h2 {
+            font-size: 13px;
+            font-weight: 600;
+            color: #9a741c;
+            margin: 0 0 10px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
         .birth-badge {
-            display: inline-block; background: #0a1322; color: #f5d782;
-            border: 1px solid #d4af37; padding: 6px 14px; border-radius: 20px;
-            font-size: 12.5px; font-weight: 600;
+            display: inline-block;
+            background: #0a1322;
+            color: #f5d782;
+            border: 1px solid #d4af37;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 12.5px;
+            font-weight: 600;
         }
         .live-age-pill {
-            display: inline-block; margin-top: 8px; background: #fdf8eb;
-            color: #7c5c12; border: 1px solid #d4af37; padding: 4px 12px;
-            border-radius: 14px; font-size: 12px; font-weight: 600; min-height: 25px;
+            display: inline-block;
+            margin-top: 8px;
+            background: #fdf8eb;
+            color: #7c5c12;
+            border: 1px solid #d4af37;
+            padding: 4px 12px;
+            border-radius: 14px;
+            font-size: 12px;
+            font-weight: 600;
         }
-        .bio { font-size: 14px; line-height: 1.55; color: #2d3748; margin: 12px 0 14px; }
+        .bio {
+            font-size: 14px;
+            line-height: 1.55;
+            color: #2d3748;
+            margin: 12px 0 14px;
+        }
         .parents {
-            font-size: 13.5px; color: #0a1322; margin-bottom: 16px; padding: 9px 14px;
-            background: #fdf8eb; border: 1px dashed #d4af37; border-radius: 10px;
+            font-size: 13.5px;
+            color: #0a1322;
+            margin-bottom: 16px;
+            padding: 9px 14px;
+            background: #fdf8eb;
+            border: 1px dashed #d4af37;
+            border-radius: 10px;
         }
-        .grid-sections { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 16px; }
-        @media (max-width: 620px) { .grid-sections { grid-template-columns: 1fr; } }
+        .grid-sections {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-bottom: 16px;
+        }
+        @media (max-width: 620px) {
+            .grid-sections {
+                grid-template-columns: 1fr;
+            }
+        }
         .section-box {
-            background: #ffffff; border-radius: 12px; padding: 14px 16px; text-align: left;
-            border: 1px solid #ece3cb; border-left: 4px solid #d4af37;
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 14px 16px;
+            text-align: left;
+            border: 1px solid #ece3cb;
+            border-left: 4px solid #d4af37;
             box-shadow: 0 3px 10px rgba(0, 0, 0, 0.03);
         }
         .section-box h3 {
-            margin-top: 0; font-size: 14.5px; color: #0a1322;
-            border-bottom: 1px solid #f0e8d5; padding-bottom: 6px; margin-bottom: 8px;
+            margin-top: 0;
+            font-size: 14.5px;
+            color: #0a1322;
+            border-bottom: 1px solid #f0e8d5;
+            padding-bottom: 6px;
+            margin-bottom: 8px;
         }
-        .section-box ul { list-style: none; padding: 0; margin: 0; }
-        .section-box li { padding: 3.5px 0; font-size: 13px; color: #374151; line-height: 1.4; }
-        .keepsake-link { color: #9a741c; font-weight: 600; text-decoration: underline; transition: color 0.2s ease; }
-        .keepsake-link:hover { color: #0a1322; }
+        .section-box ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .section-box li {
+            padding: 3.5px 0;
+            font-size: 13px;
+            color: #374151;
+            line-height: 1.4;
+        }
+        .keepsake-link {
+            color: #9a741c;
+            font-weight: 600;
+            text-decoration: underline;
+            transition: color 0.2s ease;
+        }
+        .keepsake-link:hover {
+            color: #0a1322;
+        }
         .promise-quote {
-            margin-top: 8px; padding-top: 8px; border-top: 1px dashed #e2d5b5;
-            font-style: italic; font-size: 12px; color: #5c4d2b; line-height: 1.45;
+            margin-top: 8px;
+            padding-top: 8px;
+            border-top: 1px dashed #e2d5b5;
+            font-style: italic;
+            font-size: 12px;
+            color: #5c4d2b;
+            line-height: 1.45;
         }
-        .links { margin-top: 16px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+        .links {
+            margin-top: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
         .links a, .links button {
-            display: inline-block; padding: 8px 16px; background: #0a1322; color: #f5d782;
-            border: 1.5px solid #d4af37; text-decoration: none; border-radius: 22px;
-            font-size: 13px; font-weight: 600; font-family: inherit; cursor: pointer;
+            display: inline-block;
+            padding: 8px 16px;
+            background: #0a1322;
+            color: #f5d782;
+            border: 1.5px solid #d4af37;
+            text-decoration: none;
+            border-radius: 22px;
+            font-size: 13px;
+            font-weight: 600;
+            font-family: inherit;
+            cursor: pointer;
             transition: all 0.25s ease;
         }
-        .links a:hover, .links button:hover { background: #d4af37; color: #0a1322; transform: translateY(-2px); }
+        .links a:hover, .links button:hover {
+            background: #d4af37;
+            color: #0a1322;
+            transform: translateY(-2px);
+        }
         .capsule-notice {
-            margin-top: 12px; font-size: 12.5px; color: #0a1322; background: #fdf8eb;
-            border: 1px solid #d4af37; padding: 10px 14px; border-radius: 10px; display: none;
+            margin-top: 12px;
+            font-size: 12.5px;
+            color: #0a1322;
+            background: #fdf8eb;
+            border: 1px solid #d4af37;
+            padding: 8px 14px;
+            border-radius: 10px;
+            display: none;
         }
-        .vault-unlock-btn {
-            margin-left: 8px; padding: 3px 10px; font-size: 11px; background: #0a1322;
-            color: #f5d782; border: 1px solid #d4af37; border-radius: 12px; cursor: pointer;
+        .footer {
+            margin-top: 16px;
+            font-size: 11.5px;
+            color: #7a6842;
         }
-        .footer { margin-top: 16px; font-size: 11.5px; color: #7a6842; }
     </style>
 </head>
 <body>
-  <div class="card">
-    <h1>Dhruva Srivatsa</h1>
-    <div id="live-age" class="live-age-pill"></div>
-    <p class="bio">Welcome to the digital home and time capsule of Dhruva Srivatsa.</p>
-    <div class="links">
-      <a href="https://substack.com">Substack</a>
-      <button onclick="openVault()">🔒 18th Birthday Vault</button>
+
+    <div class="card">
+        <div class="header-row">
+            <div class="logo-box">
+                <img src="image_d519b492.png" onerror="this.onerror=null;this.src='image_d519b492.jpg';" alt="Dhruva Srivatsa Royal Crest">
+            </div>
+            <div class="title-info">
+                <h1>Dhruva Srivatsa</h1>
+                <h2>Nadikoppu Srikantam</h2>
+                <div class="birth-badge">
+                    🎂 Born: 13 April 2026 • New Delhi, INDIA
+                </div>
+                <br>
+                <div id="live-age" class="live-age-pill">✨ Calculating age...</div>
+            </div>
+        </div>
+
+        <p class="bio">
+            Welcome to the digital home and time capsule of <strong>Dhruva Srivatsa</strong> — our guiding star. 
+            Created with endless love by Amma and Nanna, this space holds the letters, melodies, and first milestones of your journey.
+        </p>
+
+        <div class="parents">
+            <strong>Proud Parents:</strong> Nadikoppu Raja Rajeswari &amp; Srikantam Balaji
+        </div>
+
+        <div class="grid-sections">
+            <div class="section-box">
+                <h3>✨ Digital Footprint &amp; Keepsakes</h3>
+                <ul>
+                    <li>🌟 <strong>Named a Star:</strong> Registered in the night sky</li>
+       <li>🌱 <strong>Planted a Tree:</strong> <a href="https://sankalptaru.org/user/mi09Et/" target="_blank" rel="noopener noreferrer" style="color: #9a741c; font-weight: 600; text-decoration: underline;">Live Tree</a> • <a href="https://sankalptaru-app.s3.ap-south-1.amazonaws.com/certificates/orders/K7ip-1796878577.jpg" target="_blank" rel="noopener noreferrer" style="color: #9a741c; font-weight: 600; text-decoration: underline;">CerTreeficate™</a></li>
+
+                    
+
+
+                    <li>✍️ <strong>Letters &amp; Stories:</strong> Archived on Substack</li>
+                    <li>🎵 <strong>2026 Playlist:</strong> Curated by Mom on Spotify</li>
+                    <li>🎥 <strong>Memories:</strong> Preserved on YouTube</li>
+                </ul>
+            </div>
+
+            <div class="section-box">
+                <h3>📅 The Day You Were Born</h3>
+                <ul>
+                    <li>🗓️ <strong>Day &amp; Date:</strong> Monday, 13 April 2026</li>
+                    <li>📍 <strong>Place:</strong> New Delhi, India</li>
+                    <li>♒ <strong>Rashi (Moon Sign):</strong> Aquarius (Kumbha)</li>
+                </ul>
+                <div class="promise-quote">
+                    "May you always stay curious like the stars, grounded like the tree we planted for you, and kind in every step you take."
+                </div>
+            </div>
+        </div>
+
+        <div class="links">
+            <a href="https://substack.com/@dhruvasrivatsa" target="_blank" rel="noopener noreferrer">Read Letters (Substack)</a>
+            <a href="https://youtube.com/@dhruvasrivatsa" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://github.com/dhruvasrivatsa" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://open.spotify.com/playlist/6nRvZJfc8oMoBo9R9GsuLh" target="_blank" rel="noopener noreferrer">2026 Playlist</a>
+            <button type="button" onclick="toggleCapsule()">🔒 18th Birthday Vault</button>
+            <a href="#" onclick="copyEmail(this); return false;">Email</a>
+        </div>
+
+        <div id="capsule-msg" class="capsule-notice"></div>
+
+        <div class="footer">
+            Managed with love by Mom &amp; Dad • Established 2026
+        </div>
     </div>
-  </div>
-  <script>
-    const diff = Math.floor((new Date() - new Date(2026, 3, 13)) / 86400000);
-    document.getElementById("live-age").innerText = `✨ ${Math.floor(diff/30)}m ${diff%30}d old`;
-    function openVault() { if(prompt("PIN:") === "2026") window.open("https://substack.com"); }
-  </script>
+
+    <script>
+               function updateAge() {
+            const birthDate = new Date(2026, 3, 13);
+            const today = new Date();
+            
+            let years = today.getFullYear() - birthDate.getFullYear();
+            let months = today.getMonth() - birthDate.getMonth();
+            let days = today.getDate() - birthDate.getDate();
+
+            if (days < 0) {
+                months--;
+                const prevMonth = new Date(today.getFullYear(), today.getMonth(), 0);
+                days += prevMonth.getDate();
+            }
+            if (months < 0) {
+                years--;
+                months += 12;
+            }
+
+            let parts = [];
+            if (years > 0) parts.push(`${years} Year${years > 1 ? 's' : ''}`);
+            if (months > 0) parts.push(`${months} Month${months > 1 ? 's' : ''}`);
+            parts.push(`${days} Day${days !== 1 ? 's' : ''}`);
+
+            document.getElementById("live-age").innerText = `✨ ${parts.join(', ')} old today`;
+        }
+        updateAge();
+
+
+        function toggleCapsule() {
+            const box = document.getElementById("capsule-msg");
+            const unlockDate = new Date(2044, 3, 13);
+            const today = new Date();
+
+            if (box.style.display === "block") {
+                box.style.display = "none";
+                return;
+            }
+
+            if (today >= unlockDate) {
+                box.innerHTML = `🎉 <strong>Happy 18th Birthday, Dhruva!</strong> <a href="https://substack.com" target="_blank" rel="noopener noreferrer" style="color:#9a741c; font-weight:bold;">Open Your Secret Letter →</a>`;
+            } else {
+                const diffDays = Math.ceil((unlockDate - today) / (1000 * 60 * 60 * 24));
+                box.innerHTML = `⏳ <strong>Time Capsule Locked:</strong> Reserved for Dhruva's 18th Birthday on <strong>13 April 2044</strong> (${diffDays.toLocaleString()} days to go!).`;
+            }
+            box.style.display = "block";
+        }
+
+        function copyEmail(el) {
+            const email = 'dhruvasrivatsa.unlinked676@passinbox.com';
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(email);
+            }
+            el.innerText = '✓ Email Copied!';
+            setTimeout(() => { el.innerText = 'Email'; }, 2000);
+     
+    }
+    <script>
+        function updateAge() {
+            const birthDate = new Date(2026, 3, 13);
+            const today = new Date();
+            let years = today.getFullYear() - birthDate.getFullYear();
+            let months = today.getMonth() - birthDate.getMonth();
+            let days = today.getDate() - birthDate.getDate();
+
+            if (days < 0) {
+                months--;
+                days += new Date(today.getFullYear(), today.getMonth(), 0).getDate();
+            }
+            if (months < 0) {
+                years--;
+                months += 12;
+            }
+
+            let parts = [];
+            if (years > 0) parts.push(`${years} Year${years > 1 ? 's' : ''}`);
+            if (months > 0) parts.push(`${months} Month${months > 1 ? 's' : ''}`);
+            parts.push(`${days} Day${days !== 1 ? 's' : ''}`);
+
+            document.getElementById("live-age").innerText = `✨ ${parts.join(', ')} old today`;
+        }
+        updateAge();
+
+        function toggleCapsule() {
+            const box = document.getElementById("capsule-msg");
+            const unlockDate = new Date(2044, 3, 13);
+            const today = new Date();
+
+            if (box.style.display === "block") {
+                box.style.display = "none";
+                return;
+            }
+
+            if (today >= unlockDate) {
+                box.innerHTML = `🎉 <strong>Happy 18th Birthday, Dhruva!</strong> <a href="https://substack.com" target="_blank" style="color:#9a741c; font-weight:bold;">Open Letters →</a>`;
+            } else {
+                const diffDays = Math.ceil((unlockDate - today) / 86400000);
+                box.innerHTML = `⏳ <strong>Time Capsule Locked:</strong> Reserved for <strong>13 April 2044</strong> (${diffDays.toLocaleString()} days to go!). <button onclick="parentPreview()" style="margin-left:8px; padding:3px 10px; font-size:11px; background:#0a1322; color:#f5d782; border:1px solid #d4af37; border-radius:12px; cursor:pointer;">Parent Preview</button>`;
+            }
+            box.style.display = "block";
+        }
+
+        function parentPreview() {
+            const pin = prompt("Enter Parent Passcode:");
+            if (pin === "2026") {
+                document.getElementById("capsule-msg").innerHTML = `🔓 <strong>Unlocked:</strong> <a href="https://substack.com" target="_blank" style="color:#9a741c; font-weight:bold;">View Letters on Substack →</a>`;
+            } else if (pin !== null) {
+                alert("Incorrect Passcode!");
+            }
+        }
+
+        function copyEmail(el) {
+            if (navigator.clipboard) navigator.clipboard.writeText('dhruvasrivatsa.unlinked676@passinbox.com');
+            el.innerText = '✓ Email Copied!';
+            setTimeout(() => { el.innerText = 'Email'; }, 2000);
+        }
+    </script>
+
 </body>
 </html>
