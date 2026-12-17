@@ -1,4 +1,4 @@
-=<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -14,26 +14,35 @@
             align-items: center;
             min-height: 100vh;
             margin: 0;
-            padding: 20px;
+            padding: 15px;
         }
         .card {
             background: #ffffff;
-            max-width: 600px;
+            max-width: 720px;
             width: 100%;
-            padding: 40px 30px;
+            padding: 25px 25px;
             border-radius: 20px;
             box-shadow: 0 12px 35px rgba(13, 27, 42, 0.1);
             border: 1.5px solid #e6d5a7;
             text-align: center;
         }
+        .header-row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 15px;
+        }
         .logo-box {
-            width: 220px;
-            height: 220px;
-            margin: 0 auto 25px;
-            border-radius: 20px;
+            width: 130px;
+            height: 130px;
+            border-radius: 18px;
             overflow: hidden;
-            box-shadow: 0 8px 20px rgba(13, 27, 42, 0.25);
-            border: 3px solid #d4af37;
+            box-shadow: 0 6px 15px rgba(13, 27, 42, 0.25);
+            border: 2.5px solid #d4af37;
+            background: #0d1b2a;
+            flex-shrink: 0;
         }
         .logo-box img {
             width: 100%;
@@ -41,17 +50,25 @@
             object-fit: cover;
             display: block;
         }
+        .title-info {
+            text-align: left;
+        }
+        @media (max-width: 550px) {
+            .title-info {
+                text-align: center;
+            }
+        }
         h1 {
-            font-size: 28px;
-            margin: 10px 0 5px;
+            font-size: 26px;
+            margin: 0 0 4px;
             color: #0d1b2a;
         }
         h2 {
-            font-size: 14px;
+            font-size: 13px;
             font-weight: 600;
             color: #8c6d1f;
-            margin: 0 0 20px;
-            letter-spacing: 1.5px;
+            margin: 0 0 10px;
+            letter-spacing: 1.2px;
             text-transform: uppercase;
         }
         .birth-badge {
@@ -59,43 +76,51 @@
             background: #fdf8eb;
             color: #0d1b2a;
             border: 1px solid #d4af37;
-            padding: 10px 20px;
-            border-radius: 20px;
-            font-size: 13px;
+            padding: 6px 14px;
+            border-radius: 16px;
+            font-size: 12.5px;
             font-weight: 600;
-            margin-bottom: 20px;
-            line-height: 1.6;
         }
         .bio {
-            font-size: 15px;
-            line-height: 1.7;
+            font-size: 14px;
+            line-height: 1.55;
             color: #4a5568;
-            margin-bottom: 25px;
+            margin: 12px 0 15px;
         }
         .parents {
-            font-size: 14px;
+            font-size: 13.5px;
             color: #0d1b2a;
-            margin-bottom: 25px;
-            padding: 14px;
+            margin-bottom: 18px;
+            padding: 10px 14px;
             background: #fdfbf7;
             border: 1px dashed #d4af37;
-            border-radius: 12px;
+            border-radius: 10px;
+        }
+        .grid-sections {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 18px;
+        }
+        @media (max-width: 600px) {
+            .grid-sections {
+                grid-template-columns: 1fr;
+            }
         }
         .section-box {
             background: #f8f9fa;
-            border-radius: 14px;
-            padding: 20px;
-            margin-bottom: 22px;
+            border-radius: 12px;
+            padding: 15px;
             text-align: left;
-            border-left: 4px solid #d4af37;
+            border-left: 3.5px solid #d4af37;
         }
         .section-box h3 {
             margin-top: 0;
-            font-size: 16px;
+            font-size: 14.5px;
             color: #0d1b2a;
             border-bottom: 1px solid #e1e4e8;
-            padding-bottom: 8px;
-            margin-bottom: 12px;
+            padding-bottom: 6px;
+            margin-bottom: 8px;
         }
         .section-box ul {
             list-style: none;
@@ -103,43 +128,42 @@
             margin: 0;
         }
         .section-box li {
-            padding: 6px 0;
-            font-size: 14px;
+            padding: 4px 0;
+            font-size: 13px;
             color: #4a5568;
-            line-height: 1.5;
+            line-height: 1.4;
         }
         .promise-quote {
-            margin-top: 10px;
-            padding-top: 10px;
+            margin-top: 8px;
+            padding-top: 8px;
             border-top: 1px dashed #dcdde1;
             font-style: italic;
-            font-size: 13.5px;
+            font-size: 12.5px;
             color: #555;
         }
         .links {
-            margin-top: 25px;
+            margin-top: 15px;
         }
         .links a {
             display: inline-block;
-            margin: 6px 6px;
-            padding: 10px 20px;
+            margin: 4px 4px;
+            padding: 8px 16px;
             background: #0d1b2a;
             color: #f4d03f;
             border: 1.5px solid #d4af37;
             text-decoration: none;
-            border-radius: 25px;
-            font-size: 14px;
+            border-radius: 20px;
+            font-size: 13px;
             font-weight: 600;
             transition: all 0.3s ease;
         }
         .links a:hover {
             background: #d4af37;
             color: #0d1b2a;
-            transform: translateY(-2px);
         }
         .footer {
-            margin-top: 30px;
-            font-size: 12px;
+            margin-top: 18px;
+            font-size: 11.5px;
             color: #7f8c8d;
         }
     </style>
@@ -147,55 +171,59 @@
 <body>
 
     <div class="card">
-        <div class="logo-box">
-            <img src="image_d519b492.jpg" alt="Dhruva Srivatsa Royal Crest Logo">
-        </div>
-
-        <h1>Dhruva Srivatsa</h1>
-        <h2>Nadikoppu Srikantam</h2>
-        
-        <div class="birth-badge">
-            🎂 Born: 13 April 2026, New Delhi, INDIA
+        <div class="header-row">
+            <div class="logo-box">
+                <!-- మీ లోగో ఫైల్ పేరు వేరేది ఉంటే ఇక్కడ src="..." లో మార్చండి -->
+                <img src="image_d519b492.jpg" alt="Dhruva Srivatsa Crest">
+            </div>
+            <div class="title-info">
+                <h1>Dhruva Srivatsa</h1>
+                <h2>Nadikoppu Srikantam</h2>
+                <div class="birth-badge">
+                    🎂 Born: 13 April 2026, New Delhi, INDIA
+                </div>
+            </div>
         </div>
 
         <p class="bio">
             Welcome to the digital home and time capsule of <strong>Dhruva Srivatsa</strong> — our guiding star. 
-            Created with endless love by Amma and Nanna, this space holds the letters, melodies, and first milestones of your journey, waiting for the day you grow up and read your own story.
+            Created with endless love by Amma and Nanna, this space holds the letters, melodies, and first milestones of your journey.
         </p>
 
         <div class="parents">
-            <strong>Proud Parents:</strong><br>
-            Nadikoppu Raja Rajeswari &amp; Srikantam Balaji
+            <strong>Proud Parents:</strong> Nadikoppu Raja Rajeswari &amp; Srikantam Balaji
         </div>
 
-        <div class="section-box">
-            <h3>✨ Digital Footprint &amp; Keepsakes</h3>
-            <ul>
-                <li>🌟 <strong>Named a Star:</strong> Registered in the night sky</li>
-                <li>🌱 <strong>Planted a Tree:</strong> Growing alongside nature</li>
-                <li>✍️ <strong>Letters &amp; Stories:</strong> Archived on Substack</li>
-                <li>🎵 <strong>Birth Year Melodies:</strong> Lullabies &amp; songs curated by Mom on Spotify</li>
-                <li>🎥 <strong>Memories &amp; Milestones:</strong> Preserved on YouTube</li>
-            </ul>
-        </div>
+        <div class="grid-sections">
+            <div class="section-box">
+                <h3>✨ Digital Footprint &amp; Keepsakes</h3>
+                <ul>
+                    <li>🌟 <strong>Named a Star:</strong> Registered in the night sky</li>
+                    <li>🌱 <strong>Planted a Tree:</strong> Growing alongside nature</li>
+                    <li>✍️ <strong>Letters &amp; Stories:</strong> Archived on Substack</li>
+                    <li>🎵 <strong>2026 Playlist:</strong> Curated by Mom on Spotify</li>
+                    <li>🎥 <strong>Memories:</strong> Preserved on YouTube</li>
+                </ul>
+            </div>
 
-        <div class="section-box">
-            <h3>📅 The Day You Were Born</h3>
-            <ul>
-                <li>🗓️ <strong>Day &amp; Date:</strong> Monday, 13 April 2026</li>
-                <li>📍 <strong>Place:</strong> New Delhi, India</li>
-                <li>♈ <strong>Zodiac Sign:</strong> Aries</li>
-            </ul>
-            <div class="promise-quote">
-                "May you always stay curious like the stars, grounded like the tree we planted for you, and kind in every step you take."
+            <div class="section-box">
+                <h3>📅 The Day You Were Born</h3>
+                <ul>
+                    <li>🗓️ <strong>Day &amp; Date:</strong> Monday, 13 April 2026</li>
+                    <li>📍 <strong>Place:</strong> New Delhi, India</li>
+                    <li>♈ <strong>Zodiac Sign:</strong> Aries</li>
+                </ul>
+                <div class="promise-quote">
+                    "May you always stay curious like the stars, grounded like the tree we planted for you, and kind in every step you take."
+                </div>
             </div>
         </div>
 
         <div class="links">
-            <a href="https://substack.com/@dhruvasrivatsa" target="_blank" rel="noopener noreferrer">Read Letters (Substack)</a>
-            <a href="https://youtube.com/@dhruvasrivatsa" target="_blank" rel="noopener noreferrer">YouTube</a>
-            <a href="https://github.com/dhruvasrivatsa" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="https://open.spotify.com/playlist/6nRvZJfc8oMoBo9R9GsuLh" target="_blank" rel="noopener noreferrer">2026 Playlist</a>
+            <a href="https://substack.com" target="_blank" rel="noopener noreferrer">Read Letters (Substack)</a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://spotify.com" target="_blank" rel="noopener noreferrer">2026 Playlist</a>
             <a href="mailto:dhruvasrivatsa.unlinked676@passinbox.com">Email</a>
         </div>
 
