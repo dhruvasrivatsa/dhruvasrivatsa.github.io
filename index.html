@@ -281,67 +281,7 @@
 
         <div class="footer">
             Managed with love by Mom &amp; Dad • Established 2026
-        </div>
-    </div>
-
-    <script>
-               function updateAge() {
-            const birthDate = new Date(2026, 3, 13);
-            const today = new Date();
-            
-            let years = today.getFullYear() - birthDate.getFullYear();
-            let months = today.getMonth() - birthDate.getMonth();
-            let days = today.getDate() - birthDate.getDate();
-
-            if (days < 0) {
-                months--;
-                const prevMonth = new Date(today.getFullYear(), today.getMonth(), 0);
-                days += prevMonth.getDate();
-            }
-            if (months < 0) {
-                years--;
-                months += 12;
-            }
-
-            let parts = [];
-            if (years > 0) parts.push(`${years} Year${years > 1 ? 's' : ''}`);
-            if (months > 0) parts.push(`${months} Month${months > 1 ? 's' : ''}`);
-            parts.push(`${days} Day${days !== 1 ? 's' : ''}`);
-
-            document.getElementById("live-age").innerText = `✨ ${parts.join(', ')} old today`;
-        }
-        updateAge();
-
-
-        function toggleCapsule() {
-            const box = document.getElementById("capsule-msg");
-            const unlockDate = new Date(2044, 3, 13);
-            const today = new Date();
-
-            if (box.style.display === "block") {
-                box.style.display = "none";
-                return;
-            }
-
-            if (today >= unlockDate) {
-                box.innerHTML = `🎉 <strong>Happy 18th Birthday, Dhruva!</strong> <a href="https://substack.com" target="_blank" rel="noopener noreferrer" style="color:#9a741c; font-weight:bold;">Open Your Secret Letter →</a>`;
-            } else {
-                const diffDays = Math.ceil((unlockDate - today) / (1000 * 60 * 60 * 24));
-                box.innerHTML = `⏳ <strong>Time Capsule Locked:</strong> Reserved for Dhruva's 18th Birthday on <strong>13 April 2044</strong> (${diffDays.toLocaleString()} days to go!).`;
-            }
-            box.style.display = "block";
-        }
-
-        function copyEmail(el) {
-            const email = 'dhruvasrivatsa.unlinked676@passinbox.com';
-            if (navigator.clipboard) {
-                navigator.clipboard.writeText(email);
-            }
-            el.innerText = '✓ Email Copied!';
-            setTimeout(() => { el.innerText = 'Email'; }, 2000);
-     
-    }
-        <script>
+            <script>
         function updateAge() {
             const birthDate = new Date(2026, 3, 13);
             const today = new Date();
@@ -378,7 +318,7 @@
             }
 
             if (today >= unlockDate) {
-                box.innerHTML = `🎉 <strong>Happy 18th Birthday, Dhruva!</strong> <a href="https://substack.com" target="_blank" style="color:#9a741c; font-weight:bold;">Open Letters →</a>`;
+                box.innerHTML = `🎉 <strong>Happy 18th Birthday, Dhruva!</strong> <a href="https://substack.com/@dhruvasrivatsa" target="_blank" style="color:#9a741c; font-weight:bold;">Open Letters →</a>`;
             } else {
                 const diffDays = Math.ceil((unlockDate - today) / 86400000);
                 box.innerHTML = `⏳ <strong>Time Capsule Locked:</strong> Reserved for <strong>13 April 2044</strong> (${diffDays.toLocaleString()} days to go!). <button onclick="parentPreview()" style="margin-left:8px; padding:3px 10px; font-size:11px; background:#0a1322; color:#f5d782; border:1px solid #d4af37; border-radius:12px; cursor:pointer;">Parent Preview</button>`;
@@ -389,7 +329,7 @@
         function parentPreview() {
             const pin = prompt("Enter Parent Passcode:");
             if (pin === "2026") {
-                document.getElementById("capsule-msg").innerHTML = `🔓 <strong>Unlocked:</strong> <a href="https://substack.com" target="_blank" style="color:#9a741c; font-weight:bold;">View Letters on Substack →</a>`;
+                document.getElementById("capsule-msg").innerHTML = `🔓 <strong>Unlocked:</strong> <a href="https://substack.com/@dhruvasrivatsa" target="_blank" style="color:#9a741c; font-weight:bold;">View Letters on Substack →</a>`;
             } else if (pin !== null) {
                 alert("Incorrect Passcode!");
             }
@@ -405,5 +345,5 @@
 </body>
 </html>
 
-</body>
-</html>
+
+            
