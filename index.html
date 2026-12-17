@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+=<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -7,7 +7,7 @@
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+            background: linear-gradient(135deg, #fdfbfb 0%, #f4f1ea 100%);
             color: #2c3e50;
             display: flex;
             justify-content: center;
@@ -22,7 +22,8 @@
             width: 100%;
             padding: 40px 30px;
             border-radius: 20px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            box-shadow: 0 12px 35px rgba(13, 27, 42, 0.1);
+            border: 1.5px solid #e6d5a7;
             text-align: center;
         }
         .logo-box {
@@ -43,22 +44,23 @@
         h1 {
             font-size: 28px;
             margin: 10px 0 5px;
-            color: #1a252f;
+            color: #0d1b2a;
         }
         h2 {
-            font-size: 15px;
-            font-weight: 500;
-            color: #7f8c8d;
+            font-size: 14px;
+            font-weight: 600;
+            color: #8c6d1f;
             margin: 0 0 20px;
-            letter-spacing: 1px;
+            letter-spacing: 1.5px;
             text-transform: uppercase;
         }
         .birth-badge {
             display: inline-block;
-            background: #eef2f7;
-            color: #2c3e50;
+            background: #fdf8eb;
+            color: #0d1b2a;
+            border: 1px solid #d4af37;
             padding: 10px 20px;
-            border-radius: 16px;
+            border-radius: 20px;
             font-size: 13px;
             font-weight: 600;
             margin-bottom: 20px;
@@ -66,62 +68,79 @@
         }
         .bio {
             font-size: 15px;
-            line-height: 1.6;
-            color: #555;
+            line-height: 1.7;
+            color: #4a5568;
             margin-bottom: 25px;
         }
         .parents {
             font-size: 14px;
-            color: #34495e;
+            color: #0d1b2a;
             margin-bottom: 25px;
-            padding: 12px;
-            background: #fcfcfc;
-            border: 1px dashed #dcdde1;
-            border-radius: 10px;
-        }
-        .milestones {
-            background: #f8f9fa;
+            padding: 14px;
+            background: #fdfbf7;
+            border: 1px dashed #d4af37;
             border-radius: 12px;
-            padding: 20px;
-            margin-bottom: 30px;
-            text-align: left;
         }
-        .milestones h3 {
+        .section-box {
+            background: #f8f9fa;
+            border-radius: 14px;
+            padding: 20px;
+            margin-bottom: 22px;
+            text-align: left;
+            border-left: 4px solid #d4af37;
+        }
+        .section-box h3 {
             margin-top: 0;
             font-size: 16px;
-            color: #2c3e50;
+            color: #0d1b2a;
             border-bottom: 1px solid #e1e4e8;
             padding-bottom: 8px;
+            margin-bottom: 12px;
         }
-        .milestones ul {
+        .section-box ul {
             list-style: none;
             padding: 0;
             margin: 0;
         }
-        .milestones li {
+        .section-box li {
             padding: 6px 0;
             font-size: 14px;
             color: #4a5568;
+            line-height: 1.5;
+        }
+        .promise-quote {
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px dashed #dcdde1;
+            font-style: italic;
+            font-size: 13.5px;
+            color: #555;
+        }
+        .links {
+            margin-top: 25px;
         }
         .links a {
             display: inline-block;
-            margin: 5px 6px;
-            padding: 10px 18px;
+            margin: 6px 6px;
+            padding: 10px 20px;
             background: #0d1b2a;
             color: #f4d03f;
+            border: 1.5px solid #d4af37;
             text-decoration: none;
             border-radius: 25px;
             font-size: 14px;
             font-weight: 600;
-            transition: opacity 0.3s;
+            transition: all 0.3s ease;
         }
         .links a:hover {
-            opacity: 0.85;
+            background: #d4af37;
+            color: #0d1b2a;
+            transform: translateY(-2px);
         }
         .footer {
             margin-top: 30px;
             font-size: 12px;
-            color: #95a5a6;
+            color: #7f8c8d;
         }
     </style>
 </head>
@@ -140,8 +159,8 @@
         </div>
 
         <p class="bio">
-            Welcome to the digital home and time capsule of Dhruva Srivatsa. 
-            A space created with love to preserve memories, milestones, and stories for the future.
+            Welcome to the digital home and time capsule of <strong>Dhruva Srivatsa</strong> — our guiding star. 
+            Created with endless love by Amma and Nanna, this space holds the letters, melodies, and first milestones of your journey, waiting for the day you grow up and read your own story.
         </p>
 
         <div class="parents">
@@ -149,14 +168,27 @@
             Nadikoppu Raja Rajeswari &amp; Srikantam Balaji
         </div>
 
-        <div class="milestones">
+        <div class="section-box">
             <h3>✨ Digital Footprint &amp; Keepsakes</h3>
             <ul>
                 <li>🌟 <strong>Named a Star:</strong> Registered in the night sky</li>
                 <li>🌱 <strong>Planted a Tree:</strong> Growing alongside nature</li>
                 <li>✍️ <strong>Letters &amp; Stories:</strong> Archived on Substack</li>
+                <li>🎵 <strong>Birth Year Melodies:</strong> Lullabies &amp; songs curated by Mom on Spotify</li>
                 <li>🎥 <strong>Memories &amp; Milestones:</strong> Preserved on YouTube</li>
             </ul>
+        </div>
+
+        <div class="section-box">
+            <h3>📅 The Day You Were Born</h3>
+            <ul>
+                <li>🗓️ <strong>Day &amp; Date:</strong> Monday, 13 April 2026</li>
+                <li>📍 <strong>Place:</strong> New Delhi, India</li>
+                <li>♈ <strong>Zodiac Sign:</strong> Aries</li>
+            </ul>
+            <div class="promise-quote">
+                "May you always stay curious like the stars, grounded like the tree we planted for you, and kind in every step you take."
+            </div>
         </div>
 
         <div class="links">
@@ -164,8 +196,7 @@
             <a href="https://youtube.com/@dhruvasrivatsa" target="_blank" rel="noopener noreferrer">YouTube</a>
             <a href="https://github.com/dhruvasrivatsa" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="https://open.spotify.com/playlist/6nRvZJfc8oMoBo9R9GsuLh" target="_blank" rel="noopener noreferrer">2026 Playlist</a>
-                        <a href="mailto:dhruvasrivatsa.unlinked676@passinbox.com">Email</a>
-
+            <a href="mailto:dhruvasrivatsa.unlinked676@passinbox.com">Email</a>
         </div>
 
         <div class="footer">
