@@ -402,7 +402,7 @@
                 const diffDays = Math.ceil((unlockDate - today) / 86400000);
                 box.innerHTML = `⏳ <strong>Time Capsule Locked:</strong> Reserved for <strong>13 April 2044</strong> (${diffDays.toLocaleString()} days to go!). <button onclick="parentPreview()" style="margin-left:8px; padding:3px 10px; font-size:11px; background:#0a1322; color:#f5d782; border:1px solid #d4af37; border-radius:12px; cursor:pointer;">Parent Preview</button>`;
             }
-                        box.style.display = "block";
+   box.style.display = "block";
         }
 
         function parentPreview() {
@@ -413,7 +413,6 @@
                 alert("Incorrect Passcode!");
             }
         }
-
 
 
 
