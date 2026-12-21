@@ -403,8 +403,7 @@
                 box.innerHTML = `⏳ <strong>Time Capsule Locked:</strong> Reserved for <strong>13 April 2044</strong> (${diffDays.toLocaleString()} days to go!). <button onclick="parentPreview()" style="margin-left:8px; padding:3px 10px; font-size:11px; background:#0a1322; color:#f5d782; border:1px solid #d4af37; border-radius:12px; cursor:pointer;">Parent Preview</button>`;
             }
             box.style.display = "block";
-        }
-function parentPreview() {
+   function parentPreview() {
     const pin = prompt("Enter Parent Passcode:");
     if (pin === "1304") {
         document.getElementById("capsule-msg").innerHTML = `🔓 <strong>Unlocked:</strong> <a href="https://substack.com/@dhruvasrivatsa" target="_blank" style="color:#9a741c; font-weight:bold;">View Letters on Substack →</a>`;
