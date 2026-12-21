@@ -377,6 +377,9 @@
             document.getElementById("live-age").innerText = `✨ ${parts.join(', ')} old today`;
         }
         updateAge();
+        const spId = "6nRvZJfc8oMoBo9R9GsuLh";
+        document.getElementById("spotify-player").innerHTML = `<iframe style="border-radius:12px" src="https://spotify.com{spId}?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`;
+        document.getElementById("tree-track-link").href = "https://sankalptaru.org/user/" + "mi09Et/";
 
         function toggleCapsule() {
             const box = document.getElementById("capsule-msg");
