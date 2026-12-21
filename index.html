@@ -326,12 +326,15 @@
           <div id="spotify-player"></div>
         </div>
 
-        <!-- 🌱 CerTreeficate™ & Actual Planted Tree Gallery -->
+                <!-- 🌱 CerTreeficate™ & Actual Planted Tree Gallery -->
         <div style="margin: 22px auto; padding: 18px; background: #fdf8eb; border: 1.5px solid #d4af37; border-radius: 14px; text-align: center;">
           <h3 style="margin: 0 0 6px; color: #0a1322; font-size: 16px;">🌱 Dhruva's Birthday Tree • Tree ID #10594831</h3>
-          <p style="font-size: 12.5px; color: #5c4d2b; margin: 0 0 14px; font-style: italic;">
+          <p style="font-size: 12.5px; color: #5c4d2b; margin: 0 0 10px; font-style: italic;">
             "Planted on 12 Dec 2026 • May you grow strong, wise, &amp; rooted in love always. Endless blessings — Amma"
           </p>
+          <div style="font-size: 12px; color: #0a1322; background: #ffffff; border: 1px dashed #d4af37; border-radius: 8px; padding: 6px 12px; display: inline-block; margin-bottom: 14px;">
+            📍 <strong>Geo-Tagged GPS:</strong> 28°15'21.7"N 77°14'34.3"E
+          </div>
           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; align-items: center;">
             <div>
               <img src="certreeficate.png" alt="Dhruva Srivatsa SankalpTaru CerTreeficate" style="width: 100%; border-radius: 10px; border: 1.5px solid #d4af37; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
@@ -342,11 +345,12 @@
               <div style="font-size: 11px; color: #7c5c12; margin-top: 6px; font-weight: 600;">Live Sapling • Planted 12 Dec 2026</div>
             </div>
           </div>
-                    <div style="margin-top: 14px;">
-            <a id="tree-track-link" href="#" target="_blank" rel="noopener noreferrer" style="display: inline-block; padding: 7px 16px; background: #0a1322; color: #f5d782; border: 1px solid #d4af37; border-radius: 18px; font-size: 12px; font-weight: 600; text-decoration: none;">🌍 Track Live Tree (Tap the Tree Icon) →</a>
+          <div style="margin-top: 14px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;">
+            <a id="tree-map-link" href="#" target="_blank" rel="noopener noreferrer" style="display: inline-block; padding: 7px 16px; background: #0a1322; color: #f5d782; border: 1px solid #d4af37; border-radius: 18px; font-size: 12px; font-weight: 600; text-decoration: none;">📍 View Exact Tree on Google Maps →</a>
+            <a id="tree-track-link" href="#" target="_blank" rel="noopener noreferrer" style="display: inline-block; padding: 7px 16px; background: #ffffff; color: #0a1322; border: 1px solid #d4af37; border-radius: 18px; font-size: 12px; font-weight: 600; text-decoration: none;">🌱 SankalpTaru Forest Page →</a>
           </div>
-
         </div>
+
 
 
 
@@ -386,6 +390,9 @@
         document.getElementById("spotify-player").innerHTML = `<iframe style="border-radius:12px" src="${spUrl}" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`;
 
         document.getElementById("tree-track-link").href = "https://sankalptaru.org/user/" + "mi09Et/";
+        document.getElementById("tree-track-link").href = "https://sankalptaru.org/user/" + "mi09Et/";
+        document.getElementById("tree-map-link").href = ["https://www", "google", "com/maps/search/?api=1&query=28.256028,77.242861"].join(".");
+
 
         function toggleCapsule() {
             const box = document.getElementById("capsule-msg");
