@@ -407,13 +407,14 @@
         }
 
         function parentPreview() {
-            const pin = prompt("Enter Parent Passcode:");
-            if (pin === "2026") {
-                document.getElementById("capsule-msg").innerHTML = `🔓 <strong>Unlocked:</strong> <a href="https://substack.com/@dhruvasrivatsa" target="_blank" style="color:#9a741c; font-weight:bold;">View Letters on Substack →</a>`;
-            } else if (pin !== null) {
-                alert("Incorrect Passcode!");
-            }
-        }
+    const pin = prompt("Enter Parent Passcode:");
+    if (pin === "1304") {
+        document.getElementById("capsule-msg").innerHTML = `🔓 <strong>Unlocked:</strong> <a href="https://substack.com" target="_blank" style="color:#9a741c; font-weight:bold;">View Letters on Substack →</a>`;
+    } else if (pin !== null) {
+        alert("Incorrect Passcode!");
+    }
+}
+
 
         function copyEmail(el) {
             if (navigator.clipboard) navigator.clipboard.writeText('dhruvasrivatsa.unlinked676@passinbox.com');
